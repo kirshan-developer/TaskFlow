@@ -1,0 +1,14 @@
+@import "tailwindcss";
+body{
+    background: #000;
+    color: white;
+}
+#shrink::-webkit-scrollbar{
+    display: none;
+}
+#ALLtask::-webkit-scrollbar{
+    display: none;
+}
+#App::-webkit-scrollbar{
+    display: none;
+}
